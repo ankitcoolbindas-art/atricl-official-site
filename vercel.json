@@ -17,6 +17,14 @@
     {
       "source": "/hi/faq",
       "destination": "/hi/faq.html"
+    },
+    {
+      "source": "/glossary",
+      "destination": "/glossary.html"
+    },
+    {
+      "source": "/hi/glossary",
+      "destination": "/hi/glossary.html"
     }
   ],
   "redirects": [
@@ -28,6 +36,16 @@
     {
       "source": "/hi/faq.html",
       "destination": "/hi/faq",
+      "permanent": true
+    },
+    {
+      "source": "/glossary.html",
+      "destination": "/glossary",
+      "permanent": true
+    },
+    {
+      "source": "/hi/glossary.html",
+      "destination": "/hi/glossary",
       "permanent": true
     }
   ],
