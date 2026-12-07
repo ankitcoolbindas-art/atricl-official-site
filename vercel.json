@@ -25,6 +25,14 @@
     {
       "source": "/hi/glossary",
       "destination": "/hi/glossary.html"
+    },
+    {
+      "source": "/panel-building",
+      "destination": "/panel-building.html"
+    },
+    {
+      "source": "/hi/panel-building",
+      "destination": "/hi/panel-building.html"
     }
   ],
   "redirects": [
