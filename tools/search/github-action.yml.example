@@ -1,0 +1,14 @@
+# Copy to .github/workflows/search-index.yml (needs a token with the `workflow` scope to push).
+name: search-index
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: python3 tools/search/build-index.py --check
