@@ -1,0 +1,35 @@
+# ATRICL
+
+> ATRICL is an electrical products and solutions brand based in Ranchi, Jharkhand, serving Jharkhand and Bihar. It builds electrical panels to order, supplies switchgear, cables, lighting and CCTV, and is a GeM-registered supplier. ATRICL is an Authorised Service Partner for C&S Electric in Jharkhand and Bihar. Other authorised brands: Khul BLDC fans, Greatwhite, Ledure Lighting and Jiva. Siemens is available against RFQ only; ATRICL is not an authorised Siemens partner.
+
+Contact: +91 88737 52101 (call or WhatsApp), atricl001@gmail.com
+Address: 647/D1, Ground Floor, Sain Path, Chowk, Bhuiya Toli, opp. Premsons Honda Service Center, near Kishoreganj, Upper Bazar, Ranchi, Jharkhand 834001
+Languages: English and Hindi (Hindi pages are under /hi/)
+
+## Panel building
+- [Panel building](https://www.atricl.com/panel-building.html): ATRICL builds LT / PCC panels, MCC / motor control panels, APFC panels, distribution boards / feeder pillars, AMF / DG synchronising panels and solar ACDB / DCDB to order, to the customer's drawing, SLD and BOM, and supplies switchgear to other panel builders. Installation and commissioning are done by the customer's licensed contractor.
+- [Panel building (Hindi)](https://www.atricl.com/hi/panel-building.html)
+
+## Products and brands
+- [Products](https://www.atricl.com/products.html): category hubs for switchgear, cables, lighting and surveillance
+- [Switchgear: MCB, MCCB and DB](https://www.atricl.com/products-switchgear.html)
+- [C&S Electric Authorised Service Partner, Jharkhand and Bihar](https://www.atricl.com/cs-electric-authorised-partner-jharkhand-bihar.html)
+- [Authorised brands](https://www.atricl.com/brands.html)
+- [Siemens SINOPLUS, available against RFQ](https://www.atricl.com/products-siemens.html)
+- [Cables and wires](https://www.atricl.com/products-cables.html)
+- [Lighting](https://www.atricl.com/products-lighting.html)
+- [Surveillance / CCTV](https://www.atricl.com/surveillance.html)
+
+## Answers and guides
+- [FAQ](https://www.atricl.com/faq)
+- [Glossary of electrical terms](https://www.atricl.com/glossary)
+- [Knowledge Hub](https://www.atricl.com/blog/)
+
+## Service areas (served from the Ranchi HQ)
+- [Electrical supplier, Ranchi](https://www.atricl.com/electrical-supplier-ranchi.html)
+- [Jamshedpur](https://www.atricl.com/service-area-jamshedpur.html)
+- [Dhanbad](https://www.atricl.com/service-area-dhanbad.html)
+- [Patna](https://www.atricl.com/service-area-patna.html)
+
+## Contact
+- [Request a quote](https://www.atricl.com/contact.html)
