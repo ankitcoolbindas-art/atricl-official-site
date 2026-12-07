@@ -10,6 +10,7 @@ No server, no API key, no third-party calls. Pagefind is open source (MIT); the 
 | Overlay UI (lazy, loaded only on click/hover/focus/shortcut) | `assets/search.js`, `assets/search.css` |
 | Search index (committed, generated) | `assets/search/pagefind/` |
 | Index builder + staleness check | `tools/search/build-index.py` |
+| Adds the header icon to pages made from an older template | `tools/search/add-header-search.py` (idempotent) |
 
 Nothing search-related loads on a normal page view. `search.js`/`search.css` load when the icon is hovered, focused,
 touched or clicked, and the index is fetched when the overlay opens (only the index chunks a query needs are downloaded).
@@ -37,6 +38,10 @@ git add assets/search && git commit
   deterministic, so this is a reliable check. Run it before you push or merge.
 - `tools/search/github-action.yml.example`: copy to `.github/workflows/search-index.yml` to run the check on every PR
   (it was not added automatically because the CLI token used for this PR has no `workflow` scope).
+
+## New pages
+A page copied from an old template has no search icon. Run `python3 tools/search/add-header-search.py` (adds it where missing),
+then `python3 tools/search/build-index.py`.
 
 ## Changing the UI
 Strings (English and Hindi), the popular-search chips and the quick links are at the top of `assets/search.js`.
