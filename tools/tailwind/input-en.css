@@ -1,3 +1,5 @@
+@import "./fonts-fa-subset.css";
+@import "./fonts-en.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

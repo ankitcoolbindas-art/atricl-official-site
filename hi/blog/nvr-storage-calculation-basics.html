@@ -1,13 +1,26 @@
 <!DOCTYPE html>
 <html lang="hi" class="scroll-smooth">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KF8440X4CM"></script>
+    <!-- Google tag (gtag.js): loaded after page load or first interaction so it does not block rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-KF8440X4CM');
+      (function () {
+        var loaded = false;
+        function loadGtag() {
+          if (loaded) return; loaded = true;
+          var s = document.createElement('script');
+          s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KF8440X4CM';
+          document.head.appendChild(s);
+        }
+        ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) {
+          window.addEventListener(e, loadGtag, { once: true, passive: true });
+        });
+        if (document.readyState === 'complete') setTimeout(loadGtag, 1500);
+        else window.addEventListener('load', function () { setTimeout(loadGtag, 1500); });
+      })();
     </script>
 
     <meta charset="UTF-8">
@@ -16,9 +29,6 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <title>NVR स्टोरेज कैलकुलेशन बेसिक्स | ATRICL</title>
     <meta name="description" content="इंडस्ट्रियल NVR के लिए कैमरा काउंट, बिटरेट, रिटेंशन दिन और रिकॉर्डिंग मोड से हार्ड डिस्क का अंदाजा।">
     <link rel="canonical" href="https://www.atricl.com/hi/blog/nvr-storage-calculation-basics.html">
@@ -122,8 +132,6 @@
   ]
 }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
 
         body {
@@ -165,8 +173,12 @@
         ::-webkit-scrollbar-thumb { background: #006ae6; border-radius: 4px; }
 
     </style>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../../assets/share.css">
+    <link rel="preload" href="../../assets/fonts/noto-sans-devanagari-devanagari.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/fonts/noto-sans-devanagari-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/fonts/orbitron-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/fonts/fa-solid-subset.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/fonts/fa-brands-subset.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../../assets/tailwind-hi.css">
 </head>
 <body class="antialiased selection:bg-neonBlue selection:text-white">
@@ -175,17 +187,17 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 <div class="flex-shrink-0">
-                    <a href="../index.html"><picture><source type="image/webp" srcset="../../images/brand/atricl-logo-160.webp 160w, ../../images/brand/atricl-logo-320.webp 320w" sizes="56px"><img src="../../Gemini_Generated_Image_xzncybxzncybxznc.png" width="478" height="486" alt="ATRICL लोगो" class="h-14 w-auto mix-blend-multiply opacity-95 hover:opacity-100 transition-opacity"></picture></a>
+                    <a href="../"><picture><source type="image/webp" srcset="../../images/brand/atricl-logo-160.webp 160w, ../../images/brand/atricl-logo-320.webp 320w" sizes="56px"><img src="../../Gemini_Generated_Image_xzncybxzncybxznc.png" width="478" height="486" alt="ATRICL लोगो" class="h-14 w-auto mix-blend-multiply opacity-95 hover:opacity-100 transition-opacity"></picture></a>
                 </div>
                 <div class="hidden md:block">
                     <div class="ml-10 flex items-baseline space-x-6">
-                        <a href="../index.html" class="text-gray-700 hover:text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest">होम</a>
+                        <a href="../" class="text-gray-700 hover:text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest">होम</a>
                         <a href="../about.html" class="text-gray-700 hover:text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest">हमारे बारे में</a>
                         <a href="../products.html" class="text-gray-700 hover:text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest">प्रोडक्ट</a>
                         <a href="../brands.html" class="text-gray-700 hover:text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest">ब्रांड</a>
                         <a href="../catalogs.html" class="text-gray-700 hover:text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest" aria-label="कैटलॉग डाउनलोड">कैटलॉग</a>
                         <a href="../surveillance.html" class="text-gray-700 hover:text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest">सीसीटीवी</a>
-                        <a href="../blog/index.html" class="text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest">जानकारी</a>
+                        <a href="../blog/" class="text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest">जानकारी</a>
                         <a href="../contact.html" class="border-2 border-neonBlue text-neonBlue hover:bg-neonBlue hover:text-white transition-all px-5 py-2 rounded-full text-sm font-bold uppercase tracking-widest">कोटेशन माँगें</a>
 <span class="lang-switch inline-flex items-center gap-1 px-2 py-2 text-xs font-bold tracking-widest whitespace-nowrap"><a href="../../blog/nvr-storage-calculation-basics.html" class="text-gray-500 hover:text-neonBlue" hreflang="en" lang="en">EN</a><span class="text-gray-300 px-0.5" aria-hidden="true">|</span><a href="nvr-storage-calculation-basics.html" class="text-neonBlue" hreflang="hi" lang="hi" aria-current="page">HI</a></span>
                     </div>
@@ -198,13 +210,13 @@
         <div id="mobile-menu-backdrop" class="hidden md:hidden fixed inset-0 z-40 bg-black/20" aria-hidden="true"></div>
         <div id="mobile-menu" class="hidden md:hidden relative z-50 mx-3 mb-3 mt-1 rounded-2xl border border-white/70 bg-white/95 p-3 shadow-xl backdrop-blur-md">
           <div class="space-y-1">
-            <a href="../index.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">होम</a>
+            <a href="../" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">होम</a>
             <a href="../about.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">हमारे बारे में</a>
             <a href="../products.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">प्रोडक्ट</a>
             <a href="../brands.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">ब्रांड</a>
             <a href="../catalogs.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors" aria-label="कैटलॉग डाउनलोड">कैटलॉग</a>
             <a href="../surveillance.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">सीसीटीवी</a>
-            <a href="../blog/index.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-neonBlue hover:text-neonBlue transition-colors">जानकारी</a>
+            <a href="../blog/" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-neonBlue hover:text-neonBlue transition-colors">जानकारी</a>
             <a href="../contact.html" class="block w-full rounded-xl bg-neonBlue px-4 py-3 text-center text-base font-bold uppercase tracking-widest text-white shadow-md transition-all hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-neonBlue mt-3">कोटेशन माँगें</a>
 <span class="lang-switch inline-flex items-center gap-1 px-2 py-2 text-xs font-bold tracking-widest whitespace-nowrap"><a href="../../blog/nvr-storage-calculation-basics.html" class="text-gray-500 hover:text-neonBlue" hreflang="en" lang="en">EN</a><span class="text-gray-300 px-0.5" aria-hidden="true">|</span><a href="nvr-storage-calculation-basics.html" class="text-neonBlue" hreflang="hi" lang="hi" aria-current="page">HI</a></span>
           </div>
@@ -316,7 +328,7 @@
                 <h2 class="font-orbitron text-lg font-bold text-gray-900 mb-3">आगे पढ़ें</h2>
                 <ul class="space-y-2 text-gray-600 font-medium">
                     <li><a href="../blog/choose-industrial-switchgear-mcb-mccb-db.html">इंडस्ट्रियल स्विचगियर कैसे चुनें: MCB, MCCB और DB</a></li><li><a href="../blog/cable-selection-basics-project-procurement.html">प्रोजेक्ट के लिए केबल चुनने की बुनियाद</a></li><li><a href="../blog/electrical-products-solutions-ranchi-jharkhand.html">रांची, झारखंड और बिहार में इलेक्ट्रिकल सामान और सॉल्यूशन</a></li><li><a href="../blog/ip-vs-analog-cctv-factories.html">फैक्ट्री के लिए IP बनाम एनालॉग CCTV</a></li>
-                    <li><a href="../blog/index.html">नॉलेज हब के सारे लेख →</a></li>
+                    <li><a href="../blog/">नॉलेज हब के सारे लेख →</a></li>
                     <li><a href="../products.html">इलेक्ट्रिकल प्रोडक्ट देखें →</a></li>
                 </ul>
             </div>
@@ -360,7 +372,7 @@
                         <li><a href="../products-lighting.html" class="hover:text-neonBlue transition-colors">लाइटिंग</a></li>
                         <li><a href="../surveillance.html" class="hover:text-neonBlue transition-colors">सीसीटीवी</a></li>
                         <li><a href="../maintenance.html" class="hover:text-neonBlue transition-colors">मेंटेनेंस</a></li>
-                        <li><a href="../blog/index.html" class="hover:text-neonBlue transition-colors">नॉलेज हब</a></li>
+                        <li><a href="../blog/" class="hover:text-neonBlue transition-colors">नॉलेज हब</a></li>
                         <li><a href="../about.html" class="hover:text-neonBlue transition-colors">हमारे बारे में</a></li>
                         <li><a href="../catalogs.html" class="hover:text-neonBlue transition-colors">कैटलॉग डाउनलोड</a></li>
                     </ul>

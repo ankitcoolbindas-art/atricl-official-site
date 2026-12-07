@@ -1,13 +1,26 @@
 <!DOCTYPE html>
 <html lang="hi" class="scroll-smooth">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KF8440X4CM"></script>
+    <!-- Google tag (gtag.js): loaded after page load or first interaction so it does not block rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-KF8440X4CM');
+      (function () {
+        var loaded = false;
+        function loadGtag() {
+          if (loaded) return; loaded = true;
+          var s = document.createElement('script');
+          s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KF8440X4CM';
+          document.head.appendChild(s);
+        }
+        ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) {
+          window.addEventListener(e, loadGtag, { once: true, passive: true });
+        });
+        if (document.readyState === 'complete') setTimeout(loadGtag, 1500);
+        else window.addEventListener('load', function () { setTimeout(loadGtag, 1500); });
+      })();
     </script>
 
     <meta charset="UTF-8">
@@ -16,9 +29,6 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <title>ATRICL® | रांची, झारखंड में इलेक्ट्रिकल और CCTV सप्लायर</title>
     <meta name="description" content="ATRICL® — Smart Power. Infinite Possibilities. रांची, झारखंड और बिहार के लिए इलेक्ट्रिकल सामान, C&amp;S स्विचगियर, Ledure लाइट और CCTV। कॉल +91 88737 52101।">
     <link rel="canonical" href="https://www.atricl.com/hi/">
@@ -117,13 +127,10 @@
     <!-- Tailwind CSS for styling -->
     
     <!-- Google Fonts for futuristic typography -->
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
     
     <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- Three.js for 3D Background -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <!-- Three.js for the 3D background is loaded after page load (see script at end of body) so it does not block first paint -->
 
 
     <style>
@@ -144,7 +151,9 @@
             height: 100vh;
             z-index: -1;
             pointer-events: none; /* Let clicks pass through to HTML */
+            animation: canvas-fade-in 1.2s ease-out both;
         }
+        @keyframes canvas-fade-in { from { opacity: 0; } to { opacity: 1; } }
 
         /* Glassmorphism utilities - Light Mode */
         .glass-panel {
@@ -211,7 +220,11 @@
             transition: opacity 0.3s ease-in-out;
         }
     </style>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="../assets/fonts/noto-sans-devanagari-devanagari.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/noto-sans-devanagari-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/orbitron-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/fa-solid-subset.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/fa-brands-subset.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../assets/tailwind-hi.css">
 </head>
 <body class="antialiased selection:bg-neonBlue selection:text-white">
@@ -225,7 +238,7 @@
             <div class="flex items-center justify-between h-20">
                 <div class="flex-shrink-0 cursor-pointer">
                     <!-- Added mix-blend-multiply to blend the white background seamlessly into the design -->
-                    <a href="index.html"><picture><source type="image/webp" srcset="../images/brand/atricl-logo-160.webp 160w, ../images/brand/atricl-logo-320.webp 320w" sizes="56px"><img src="../Gemini_Generated_Image_xzncybxzncybxznc.png" width="478" height="486" alt="ATRICL लोगो" class="h-14 w-auto mix-blend-multiply opacity-95 hover:opacity-100 transition-opacity"></picture></a>
+                    <a href="./"><picture><source type="image/webp" srcset="../images/brand/atricl-logo-160.webp 160w, ../images/brand/atricl-logo-320.webp 320w" sizes="56px"><img src="../Gemini_Generated_Image_xzncybxzncybxznc.png" width="478" height="486" alt="ATRICL लोगो" class="h-14 w-auto mix-blend-multiply opacity-95 hover:opacity-100 transition-opacity"></picture></a>
                 </div>
                 <div class="hidden md:block">
                     <div class="ml-10 flex items-baseline space-x-8">
@@ -235,10 +248,10 @@
                         <a href="brands.html" class="text-gray-700 hover:text-neonBlue transition-colors px-3 py-2 rounded-md text-sm font-bold uppercase tracking-widest">ब्रांड</a>
                         <a href="catalogs.html" class="text-gray-700 hover:text-neonBlue transition-colors px-2 py-2 rounded-md text-sm font-bold uppercase tracking-widest" aria-label="कैटलॉग डाउनलोड">कैटलॉग</a>
                         <a href="surveillance.html" class="text-gray-700 hover:text-neonBlue transition-colors px-3 py-2 rounded-md text-sm font-bold uppercase tracking-widest">सीसीटीवी</a>
-                        <a href="blog/index.html" class="text-gray-700 hover:text-neonBlue transition-colors px-3 py-2 rounded-md text-sm font-bold uppercase tracking-widest">जानकारी</a>
-                        <a href="faq.html" class="text-gray-700 hover:text-neonBlue transition-colors px-3 py-2 rounded-md text-sm font-bold uppercase tracking-widest">सवाल-जवाब</a>
+                        <a href="blog/" class="text-gray-700 hover:text-neonBlue transition-colors px-3 py-2 rounded-md text-sm font-bold uppercase tracking-widest">जानकारी</a>
+                        <a href="faq" class="text-gray-700 hover:text-neonBlue transition-colors px-3 py-2 rounded-md text-sm font-bold uppercase tracking-widest">सवाल-जवाब</a>
                         <a href="contact.html" class="border-2 border-neonBlue text-neonBlue hover:bg-neonBlue hover:text-white transition-all px-5 py-2 rounded-full text-sm font-bold uppercase tracking-widest">कोटेशन माँगें</a>
-<span class="lang-switch inline-flex items-center gap-1 px-2 py-2 text-xs font-bold tracking-widest whitespace-nowrap"><a href="../index.html" class="text-gray-500 hover:text-neonBlue" hreflang="en" lang="en">EN</a><span class="text-gray-300 px-0.5" aria-hidden="true">|</span><a href="index.html" class="text-neonBlue" hreflang="hi" lang="hi" aria-current="page">HI</a></span>
+<span class="lang-switch inline-flex items-center gap-1 px-2 py-2 text-xs font-bold tracking-widest whitespace-nowrap"><a href="../" class="text-gray-500 hover:text-neonBlue" hreflang="en" lang="en">EN</a><span class="text-gray-300 px-0.5" aria-hidden="true">|</span><a href="./" class="text-neonBlue" hreflang="hi" lang="hi" aria-current="page">HI</a></span>
                     </div>
                 </div>
                 <button type="button" id="mobile-menu-button" class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-neonBlue hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-neonBlue" aria-controls="mobile-menu" aria-expanded="false" aria-label="मेनू खोलें">
@@ -255,10 +268,10 @@
             <a href="brands.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">ब्रांड</a>
             <a href="catalogs.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors" aria-label="कैटलॉग डाउनलोड">कैटलॉग</a>
             <a href="surveillance.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">सीसीटीवी</a>
-            <a href="blog/index.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">जानकारी</a>
-            <a href="faq.html" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">सवाल-जवाब</a>
+            <a href="blog/" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">जानकारी</a>
+            <a href="faq" class="block w-full rounded-xl px-4 py-3 text-base font-bold uppercase tracking-widest text-gray-700 hover:text-neonBlue transition-colors">सवाल-जवाब</a>
             <a href="contact.html" class="block w-full rounded-xl bg-neonBlue px-4 py-3 text-center text-base font-bold uppercase tracking-widest text-white shadow-md transition-all hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-neonBlue mt-3">कोटेशन माँगें</a>
-<span class="lang-switch inline-flex items-center gap-1 px-2 py-2 text-xs font-bold tracking-widest whitespace-nowrap"><a href="../index.html" class="text-gray-500 hover:text-neonBlue" hreflang="en" lang="en">EN</a><span class="text-gray-300 px-0.5" aria-hidden="true">|</span><a href="index.html" class="text-neonBlue" hreflang="hi" lang="hi" aria-current="page">HI</a></span>
+<span class="lang-switch inline-flex items-center gap-1 px-2 py-2 text-xs font-bold tracking-widest whitespace-nowrap"><a href="../" class="text-gray-500 hover:text-neonBlue" hreflang="en" lang="en">EN</a><span class="text-gray-300 px-0.5" aria-hidden="true">|</span><a href="./" class="text-neonBlue" hreflang="hi" lang="hi" aria-current="page">HI</a></span>
           </div>
         </div>
     </nav>
@@ -351,7 +364,7 @@
                     
                     <div class="relative h-full min-h-[300px] rounded-2xl border border-gray-200 bg-gray-50 overflow-hidden flex items-center justify-center group shadow-inner">
                         <!-- Abstract representation of the founder/company vision -->
-                        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 group-hover:opacity-20 transition-opacity duration-700 mix-blend-multiply"></div>
+                        <div class="absolute inset-0 bg-[url('/images/home/circuit-board-bg.webp')] bg-cover bg-center opacity-10 group-hover:opacity-20 transition-opacity duration-700 mix-blend-multiply"></div>
                         <div class="relative z-10 text-center p-8 bg-white/60 backdrop-blur-sm rounded-xl border border-white">
                             <i class="fa-solid fa-microchip text-6xl text-neonBlue mb-4 drop-shadow-md"></i>
                             <h4 class="font-orbitron text-xl font-bold tracking-widest text-gray-900">काम के हिसाब से बनाया</h4>
@@ -548,9 +561,9 @@
                         <li><a href="products-lighting.html" class="hover:text-neonBlue transition-colors">लाइटिंग</a></li>
                         <li><a href="surveillance.html" class="hover:text-neonBlue transition-colors">सीसीटीवी</a></li>
                         <li><a href="maintenance.html" class="hover:text-neonBlue transition-colors">मेंटेनेंस</a></li>
-                        <li><a href="blog/index.html" class="hover:text-neonBlue transition-colors">नॉलेज हब</a></li>
+                        <li><a href="blog/" class="hover:text-neonBlue transition-colors">नॉलेज हब</a></li>
                         <li><a href="about.html" class="hover:text-neonBlue transition-colors">हमारे बारे में</a></li>
-                        <li><a href="faq.html" class="hover:text-neonBlue transition-colors">सवाल-जवाब</a></li>
+                        <li><a href="faq" class="hover:text-neonBlue transition-colors">सवाल-जवाब</a></li>
                         <li><a href="catalogs.html" class="hover:text-neonBlue transition-colors">कैटलॉग डाउनलोड</a></li>
                     </ul>
                 </div>
@@ -588,7 +601,7 @@
                 <p>© 2024 - 2026 ATRICL. संस्थापक Ankit Kumar. सारे सिस्टम चालू।</p>
                 <div class="mt-4 md:mt-0 space-x-4">
                     <a href="contact.html" class="hover:text-gray-800">संपर्क</a>
-                    <a href="faq.html" class="hover:text-gray-800">सवाल-जवाब</a>
+                    <a href="faq" class="hover:text-gray-800">सवाल-जवाब</a>
                     <a href="products.html" class="hover:text-gray-800">प्रोडक्ट</a>
                 </div>
             </div>
@@ -631,6 +644,7 @@
     </script>
     <script>
     window.addEventListener('DOMContentLoaded', function () {
+        function startScene() {
         // Set up scene, camera, and renderer
         const container = document.getElementById('canvas-container');
         const scene = new THREE.Scene();
@@ -640,10 +654,10 @@
 
         const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
         // Alpha set to true allows HTML background color to show through
-        const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+        const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: window.innerWidth >= 768 });
         
         renderer.setSize(window.innerWidth, window.innerHeight);
-        renderer.setPixelRatio(window.devicePixelRatio);
+        renderer.setPixelRatio(window.innerWidth >= 768 ? Math.min(window.devicePixelRatio, 2) : 1);
         container.appendChild(renderer.domElement);
 
         // Core Object: Representing Electrical/Data Core
@@ -732,27 +746,34 @@
         // Animation Loop
         const clock = new THREE.Clock();
 
-        function animate() {
+        // On small screens the scene is drawn at ~30 fps (rotation speed is compensated) to save CPU/battery
+        const smallScreen = window.innerWidth < 768;
+        let lastFrame = 0;
+
+        function animate(now) {
             requestAnimationFrame(animate);
-            
+            if (smallScreen && now - lastFrame < 33) return;
+            lastFrame = now;
+            const k = smallScreen ? 2 : 1;
+
             const elapsedTime = clock.getElapsedTime();
 
             // Smooth mouse follow (Parallax effect)
             targetX = mouseX * 0.001;
             targetY = mouseY * 0.001;
             
-            core.rotation.y += 0.005;
-            core.rotation.x += 0.002;
+            core.rotation.y += 0.005 * k;
+            core.rotation.x += 0.002 * k;
             
-            innerCore.rotation.y -= 0.008;
-            innerCore.rotation.z += 0.005;
+            innerCore.rotation.y -= 0.008 * k;
+            innerCore.rotation.z += 0.005 * k;
 
             // Slowly rotate particle field
             particlesMesh.rotation.y = elapsedTime * 0.05;
             
             // Add subtle mouse parallax to camera
-            camera.position.x += (mouseX * 0.01 - camera.position.x) * 0.05;
-            camera.position.y += (-mouseY * 0.01 - camera.position.y) * 0.05;
+            camera.position.x += (mouseX * 0.01 - camera.position.x) * 0.05 * k;
+            camera.position.y += (-mouseY * 0.01 - camera.position.y) * 0.05 * k;
             camera.lookAt(scene.position);
 
             renderer.render(scene, camera);
@@ -765,19 +786,13 @@
             renderer.setSize(window.innerWidth, window.innerHeight);
         });
 
-        // Ensure animation starts only after page is loaded completely
-        window.onload = () => {
-            // Force page load at the top (Home Section)
-            if ('scrollRestoration' in history) {
-                history.scrollRestoration = 'manual';
-            }
-            window.scrollTo(0, 0);
+        animate();
+        }
 
-            animate();
-            
-            // Intersection Observer for scroll animations (Reveal effect)
+        // Scroll-reveal runs as soon as the DOM is ready (previously waited for window.onload, which delayed first paint of the hero text)
+        (function () {
             const revealElements = document.querySelectorAll('.reveal');
-            
+
             const revealOptions = {
                 threshold: 0.05, // Lowered threshold so elements trigger earlier/reliably
                 rootMargin: "0px 0px -20px 0px"
@@ -796,6 +811,26 @@
             revealElements.forEach(el => {
                 revealObserver.observe(el);
             });
+        })();
+
+        // Load Three.js after the page has loaded, then start the 3D background
+        window.onload = () => {
+            // Force page load at the top (Home Section)
+            if ('scrollRestoration' in history) {
+                history.scrollRestoration = 'manual';
+            }
+            window.scrollTo(0, 0);
+
+            // Decorative 3D background: start when the browser is idle (or after 3 s at the latest)
+            const loadThree = function () {
+                if (loadThree.done) return; loadThree.done = true;
+                const s = document.createElement('script');
+                s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+                s.onload = startScene;
+                document.head.appendChild(s);
+            };
+            if ('requestIdleCallback' in window) requestIdleCallback(loadThree, { timeout: 3000 });
+            else setTimeout(loadThree, 3000);
         };
         });
     </script>
