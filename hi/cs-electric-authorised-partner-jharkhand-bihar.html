@@ -214,6 +214,12 @@
         ::-webkit-scrollbar-track { background: #f1f5f9; }
         ::-webkit-scrollbar-thumb { background: #006ae6; border-radius: 4px; }
 
+        /* Header search icon (button + lazy loader are in the nav; overlay CSS/JS load on first use) */
+        #site-search-btn { margin-left: auto; flex: none; }
+        @media (min-width: 768px) { #site-search-btn { margin-left: 0; } }
+        /* The 10-item desktop nav is ~1245px wide and was clipped below ~1500px. Use the menu button below 1280px and tighten the gaps from 1280px. */
+        @media (min-width: 768px) and (max-width: 1279px) { nav .hidden.md\:block { display: none; } #mobile-menu-button { display: inline-flex; } #mobile-menu:not(.hidden), #mobile-menu-backdrop:not(.hidden) { display: block; } #site-search-btn { margin-left: auto; } }
+        @media (min-width: 1280px) { nav .space-x-8 > :not([hidden]) ~ :not([hidden]) { margin-left: 0.5rem; } nav .hidden.md\:block > .ml-10 { margin-left: 1rem; } }
     </style>
 
     <link rel="preload" href="../assets/fonts/noto-sans-devanagari-devanagari.woff2" as="font" type="font/woff2" crossorigin>
@@ -244,6 +250,8 @@
 <span class="lang-switch inline-flex items-center gap-1 px-2 py-2 text-xs font-bold tracking-widest whitespace-nowrap"><a href="../cs-electric-authorised-partner-jharkhand-bihar.html" class="text-gray-500 hover:text-neonBlue" hreflang="en" lang="en">EN</a><span class="text-gray-300 px-0.5" aria-hidden="true">|</span><a href="cs-electric-authorised-partner-jharkhand-bihar.html" class="text-neonBlue" hreflang="hi" lang="hi" aria-current="page">HI</a></span>
                     </div>
                 </div>
+                <button type="button" id="site-search-btn" class="inline-flex items-center justify-center p-2 rounded-md text-neonBlue hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-neonBlue" aria-label="साइट में खोजें" title="साइट में खोजें" aria-haspopup="dialog" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
+                <script>(function(){var b=document.getElementById('site-search-btn'),p;function L(){return p||(p=new Promise(function(r){var s=document.createElement('script');s.src='/assets/search.js';s.onload=r;document.head.appendChild(s)}))}function O(){L().then(function(){atriclSearch.open()})}b.addEventListener('click',O);['pointerenter','focus','touchstart'].forEach(function(e){b.addEventListener(e,L,{once:true,passive:true})});addEventListener('keydown',function(e){var t=e.target||{},k=(e.key||'').toLowerCase();if((k==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)&&!t.isContentEditable)||((e.ctrlKey||e.metaKey)&&k==='k')){e.preventDefault();O()}})})();</script>
                 <button type="button" id="mobile-menu-button" class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-neonBlue hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-neonBlue" aria-controls="mobile-menu" aria-expanded="false" aria-label="मेनू खोलें">
                     <i class="fa-solid fa-bars text-2xl" id="mobile-menu-icon"></i>
                 </button>
