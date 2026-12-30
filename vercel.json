@@ -33,6 +33,230 @@
     {
       "source": "/hi/panel-building",
       "destination": "/hi/panel-building.html"
+    },
+    {
+      "source": "/products",
+      "destination": "/products.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/brands-cs-electric",
+      "destination": "/brands-cs-electric.html"
+    },
+    {
+      "source": "/brands-greatwhite",
+      "destination": "/brands-greatwhite.html"
+    },
+    {
+      "source": "/brands-jiva",
+      "destination": "/brands-jiva.html"
+    },
+    {
+      "source": "/brands-khul-bldc-fan",
+      "destination": "/brands-khul-bldc-fan.html"
+    },
+    {
+      "source": "/brands-ledure-lighting",
+      "destination": "/brands-ledure-lighting.html"
+    },
+    {
+      "source": "/brands",
+      "destination": "/brands.html"
+    },
+    {
+      "source": "/catalogs",
+      "destination": "/catalogs.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/cs-electric-authorised-partner-jharkhand-bihar",
+      "destination": "/cs-electric-authorised-partner-jharkhand-bihar.html"
+    },
+    {
+      "source": "/cs-electric-bihar",
+      "destination": "/cs-electric-bihar.html"
+    },
+    {
+      "source": "/cs-electric-jharkhand",
+      "destination": "/cs-electric-jharkhand.html"
+    },
+    {
+      "source": "/cs-electric-ranchi",
+      "destination": "/cs-electric-ranchi.html"
+    },
+    {
+      "source": "/electrical-supplier-ranchi",
+      "destination": "/electrical-supplier-ranchi.html"
+    },
+    {
+      "source": "/ledure-lighting-bihar",
+      "destination": "/ledure-lighting-bihar.html"
+    },
+    {
+      "source": "/ledure-lighting-dealer-ranchi-jharkhand-bihar",
+      "destination": "/ledure-lighting-dealer-ranchi-jharkhand-bihar.html"
+    },
+    {
+      "source": "/ledure-lighting-jharkhand",
+      "destination": "/ledure-lighting-jharkhand.html"
+    },
+    {
+      "source": "/ledure-lighting-ranchi",
+      "destination": "/ledure-lighting-ranchi.html"
+    },
+    {
+      "source": "/maintenance",
+      "destination": "/maintenance.html"
+    },
+    {
+      "source": "/products-cables",
+      "destination": "/products-cables.html"
+    },
+    {
+      "source": "/products-lighting",
+      "destination": "/products-lighting.html"
+    },
+    {
+      "source": "/products-siemens",
+      "destination": "/products-siemens.html"
+    },
+    {
+      "source": "/products-switchgear",
+      "destination": "/products-switchgear.html"
+    },
+    {
+      "source": "/service-area-dhanbad",
+      "destination": "/service-area-dhanbad.html"
+    },
+    {
+      "source": "/service-area-jamshedpur",
+      "destination": "/service-area-jamshedpur.html"
+    },
+    {
+      "source": "/service-area-patna",
+      "destination": "/service-area-patna.html"
+    },
+    {
+      "source": "/surveillance",
+      "destination": "/surveillance.html"
+    },
+    {
+      "source": "/hi/products",
+      "destination": "/hi/products.html"
+    },
+    {
+      "source": "/hi/about",
+      "destination": "/hi/about.html"
+    },
+    {
+      "source": "/hi/brands-cs-electric",
+      "destination": "/hi/brands-cs-electric.html"
+    },
+    {
+      "source": "/hi/brands-greatwhite",
+      "destination": "/hi/brands-greatwhite.html"
+    },
+    {
+      "source": "/hi/brands-jiva",
+      "destination": "/hi/brands-jiva.html"
+    },
+    {
+      "source": "/hi/brands-khul-bldc-fan",
+      "destination": "/hi/brands-khul-bldc-fan.html"
+    },
+    {
+      "source": "/hi/brands-ledure-lighting",
+      "destination": "/hi/brands-ledure-lighting.html"
+    },
+    {
+      "source": "/hi/brands",
+      "destination": "/hi/brands.html"
+    },
+    {
+      "source": "/hi/catalogs",
+      "destination": "/hi/catalogs.html"
+    },
+    {
+      "source": "/hi/contact",
+      "destination": "/hi/contact.html"
+    },
+    {
+      "source": "/hi/cs-electric-authorised-partner-jharkhand-bihar",
+      "destination": "/hi/cs-electric-authorised-partner-jharkhand-bihar.html"
+    },
+    {
+      "source": "/hi/cs-electric-bihar",
+      "destination": "/hi/cs-electric-bihar.html"
+    },
+    {
+      "source": "/hi/cs-electric-jharkhand",
+      "destination": "/hi/cs-electric-jharkhand.html"
+    },
+    {
+      "source": "/hi/cs-electric-ranchi",
+      "destination": "/hi/cs-electric-ranchi.html"
+    },
+    {
+      "source": "/hi/electrical-supplier-ranchi",
+      "destination": "/hi/electrical-supplier-ranchi.html"
+    },
+    {
+      "source": "/hi/ledure-lighting-bihar",
+      "destination": "/hi/ledure-lighting-bihar.html"
+    },
+    {
+      "source": "/hi/ledure-lighting-dealer-ranchi-jharkhand-bihar",
+      "destination": "/hi/ledure-lighting-dealer-ranchi-jharkhand-bihar.html"
+    },
+    {
+      "source": "/hi/ledure-lighting-jharkhand",
+      "destination": "/hi/ledure-lighting-jharkhand.html"
+    },
+    {
+      "source": "/hi/ledure-lighting-ranchi",
+      "destination": "/hi/ledure-lighting-ranchi.html"
+    },
+    {
+      "source": "/hi/maintenance",
+      "destination": "/hi/maintenance.html"
+    },
+    {
+      "source": "/hi/products-cables",
+      "destination": "/hi/products-cables.html"
+    },
+    {
+      "source": "/hi/products-lighting",
+      "destination": "/hi/products-lighting.html"
+    },
+    {
+      "source": "/hi/products-siemens",
+      "destination": "/hi/products-siemens.html"
+    },
+    {
+      "source": "/hi/products-switchgear",
+      "destination": "/hi/products-switchgear.html"
+    },
+    {
+      "source": "/hi/service-area-dhanbad",
+      "destination": "/hi/service-area-dhanbad.html"
+    },
+    {
+      "source": "/hi/service-area-jamshedpur",
+      "destination": "/hi/service-area-jamshedpur.html"
+    },
+    {
+      "source": "/hi/service-area-patna",
+      "destination": "/hi/service-area-patna.html"
+    },
+    {
+      "source": "/hi/surveillance",
+      "destination": "/hi/surveillance.html"
     }
   ],
   "redirects": [
